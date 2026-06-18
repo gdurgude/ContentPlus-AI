@@ -124,9 +124,9 @@ MIT License - feel free to use for personal or commercial projects
 
 ## 👨‍💻 Author
 
-**Aditya Sudesh Khavanekar**
+**Gaurav Durgude**
 - GitHub: [@gdurgude](https://github.com/gdurgude)
-- Email: Contact via GitHub
+- Email: gdurgude@binghamton.edu
 
 ## 🤝 Contributing
 
